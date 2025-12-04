@@ -1,0 +1,29 @@
+#pragma once
+
+// NOLINTBEGIN(cppcoreguidelines-macro-usage)
+
+#cmakedefine PRISMS_PF_SOURCE_DIR "@PRISMS_PF_SOURCE_DIR@"
+
+// Optional features:
+#cmakedefine PRISMS_PF_WITH_ZLIB
+#cmakedefine PRISMS_PF_WITH_HDF5
+#cmakedefine PRISMS_PF_WITH_SUNDIALS
+#cmakedefine PRISMS_PF_WITH_CALIPER
+#cmakedefine PRISMS_PF_WTIH_CUDA
+
+// Flags for enabling and disabling certain features
+#cmakedefine ADDITIONAL_OPTIMIZATIONS
+
+// Macros for opening and closing prisms namespace
+#define PRISMS_PF_BEGIN_NAMESPACE \
+  namespace prisms                \
+  {
+#define PRISMS_PF_END_NAMESPACE }
+
+// Replacement macros for caliper that do nothing
+#ifndef PRISMS_PF_WITH_CALIPER
+#  define CALI_MARK_BEGIN(region_name)
+#  define CALI_MARK_END(region_name)
+#endif
+
+// NOLINTEND(cppcoreguidelines-macro-usage)

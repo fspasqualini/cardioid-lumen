@@ -25,9 +25,6 @@ ENV/
 sim-results/
 simulations/
 
-# Reference repositories (external code, too large for git)
-References/
-
 # HDF5 and data files
 *.h5
 *.hdf5

@@ -1,0 +1,11 @@
+frame_index,time_seconds,filename
+1,0.100000,frame_0001_t0.1s.png
+2,0.200000,frame_0002_t0.2s.png
+3,0.300000,frame_0003_t0.3s.png
+4,0.400000,frame_0004_t0.4s.png
+5,0.500000,frame_0005_t0.5s.png
+6,0.600000,frame_0006_t0.6s.png
+7,0.700000,frame_0007_t0.7s.png
+8,0.800000,frame_0008_t0.8s.png
+9,0.900000,frame_0009_t0.9s.png
+10,1.000000,frame_0010_t1s.png

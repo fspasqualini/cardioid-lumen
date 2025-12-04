@@ -1,0 +1,47 @@
+# ----- Virtual Environments -----
+# Standard virtual environment
+venv/
+
+# Alternative virtual environment names
+*.venv/
+.env/
+
+# Data files
+*.json
+*.pkl
+
+# ----- Compiled Python Files -----
+*.pyc
+__pycache__/
+
+# ----- Build and Package Data -----
+comfit.egg-info/
+build/
+
+# ----- IDE and Editor Configurations -----
+# PyCharm configuration
+.idea/
+
+# VS Code configuration
+.vscode/
+
+# ----- Jupyter Notebooks -----
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# ----- Picture and movie files -----
+*.png
+!/docs/img/*.png
+
+*.mp4
+
+*.gif
+!/docs/img/*.gif
+!/JOSS_paper/*.gif
+!/JOSS_paper/*.png
+!/tutorial/qm_assignment/differential_figure.png
+!/tutorial/preprompt_demo.gif
+.DS_Store
+
+
+*solution.ipynb

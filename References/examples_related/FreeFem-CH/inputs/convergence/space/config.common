@@ -1,0 +1,7 @@
+#include "../config.common"
+
+// Time step and number of iterations
+#define SOLVER_NITER BASE_NITER
+#define SOLVER_DT BASE_TIME_STEP
+
+// vim: ft=cpp

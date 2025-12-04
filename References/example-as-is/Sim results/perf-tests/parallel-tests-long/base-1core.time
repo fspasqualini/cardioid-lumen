@@ -1,0 +1,835 @@
+writing log to: file:///home/codex/Projects/CH2-gastruloid/custom-script/perf-tests/parallel-tests-long/base-1core/log.html
+NUTILS 9.1 "Jook-Sing"
+arguments > size=10cm
+arguments > epsilon=1mm
+arguments > mobility=1mL*s/kg
+arguments > stens=50mN/m
+arguments > wtensn=30mN/m
+arguments > wtensp=20mN/m
+arguments > nelems=50
+arguments > etype=rectilinear
+arguments > degree=1
+arguments > timestep=0.1s
+arguments > tol=1nJ/m
+arguments > endtime=10s
+arguments > seed=0
+arguments > circle=True
+arguments > stable=True
+arguments > showflux=False
+start 2025-09-28 16:52:55
+mesh is too coarse, consider increasing nelems to 100
+contact angle: 78°
+factor > analysing function of φ
+factor > constructing sparse polynomial C1 + C2 φ^2 + C3 φ^4
+factor > monomial 1/3 > 1 coefficients for scalar array (100.0% full)
+factor > monomial 2/3 > 22,801 coefficients for (np.int64(2601), np.int64(2601)) array (0.3% full)
+factor > monomial 3/3 > 564,001 coefficients for (np.int64(2601), np.int64(2601), np.int64(2601), np.int64(2601)) array (0.0% full)
+factor > factored function contains 586,803 coefficients (4MB)
+factor > analysing function of φ
+factor > constructing sparse polynomial C1 φ^2
+factor > monomial 1/1 > 22,801 coefficients for (np.int64(2601), np.int64(2601)) array (0.3% full)
+factor > factored function contains 22,801 coefficients (0MB)
+factor > analysing function of φ
+factor > constructing sparse polynomial C1 + C2 φ
+factor > monomial 1/2 > 1 coefficients for scalar array (100.0% full)
+factor > monomial 2/2 > 200 coefficients for (np.int64(2601),) array (7.7% full)
+factor > factored function contains 201 coefficients (0MB)
+factor > analysing function of φ, η, φ0, dt
+factor > constructing sparse polynomial C1 φ φ0 + C2 φ^2 + C3 η φ + C4 η φ0 + C5 φ0^2 + C6 dt η^2 + C7 φ φ0^3 + C8 φ^4 + C9 φ^3 φ0 + C10 φ^2 φ0^2 + C11 φ0^4
+factor > monomial 1/11 > 22,801 coefficients for (np.int64(2601), np.int64(2601)) array (0.3% full)
+factor > monomial 2/11 > 22,801 coefficients for (np.int64(2601), np.int64(2601)) array (0.3% full)
+factor > monomial 3/11 > 22,801 coefficients for (np.int64(2601), np.int64(2601)) array (0.3% full)
+factor > monomial 4/11 > 22,801 coefficients for (np.int64(2601), np.int64(2601)) array (0.3% full)
+factor > monomial 5/11 > 22,801 coefficients for (np.int64(2601), np.int64(2601)) array (0.3% full)
+factor > monomial 6/11 > 22,801 coefficients for (np.int64(2601), np.int64(2601)) array (0.3% full)
+factor > monomial 7/11 > 0 coefficients for (np.int64(2601), np.int64(2601), np.int64(2601), np.int64(2601)) array (0.0% full)
+factor > monomial 8/11 > 564,001 coefficients for (np.int64(2601), np.int64(2601), np.int64(2601), np.int64(2601)) array (0.0% full)
+factor > monomial 9/11 > 564,001 coefficients for (np.int64(2601), np.int64(2601), np.int64(2601), np.int64(2601)) array (0.0% full)
+factor > monomial 10/11 > 564,001 coefficients for (np.int64(2601), np.int64(2601), np.int64(2601), np.int64(2601)) array (0.0% full)
+factor > monomial 11/11 > 564,001 coefficients for (np.int64(2601), np.int64(2601), np.int64(2601), np.int64(2601)) array (0.0% full)
+factor > factored function contains 2,392,810 coefficients (18MB)
+factor > analysing function of φ
+factor > constructing sparse polynomial C1 φ
+factor > monomial 1/1 > 160,000 coefficients for (np.int64(62500), np.int64(2601)) array (0.1% full)
+factor > factored function contains 160,000 coefficients (1MB)
+timestep 1/100 > energy: 140,149μJ/m (58% mixture, 37% interface, 6% wall)
+timestep 1/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 1/100 > solve > iter 0 > residual norm: 5.3e+06
+timestep 1/100 > solve > iter 1 > residual norm: 2.4e+05 (20%)
+timestep 1/100 > solve > iter 2 > residual norm: 7.2e+03 (43%)
+timestep 1/100 > solve > iter 3 > residual norm: 2.4e+01 (79%)
+timestep 1/100 > solve > iter 4 > residual norm: 8.3e-04 (100%)
+timestep 1/100 > solve > optimal value: 1.0e+08
+timestep 1/100 > phase.png
+timestep 2/100 > energy: 98,331μJ/m (84% mixture, 8% interface, 8% wall)
+timestep 2/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 2/100 > solve > iter 0 > residual norm: 1.3e+06
+timestep 2/100 > solve > iter 1 > residual norm: 1.7e+05 (14%)
+timestep 2/100 > solve > iter 2 > residual norm: 5.5e+03 (39%)
+timestep 2/100 > solve > iter 3 > residual norm: 1.0e+01 (84%)
+timestep 2/100 > solve > iter 4 > residual norm: 7.8e-05 (100%)
+timestep 2/100 > solve > optimal value: 9.4e+07
+timestep 2/100 > phase.png
+timestep 3/100 > energy: 90,085μJ/m (80% mixture, 12% interface, 8% wall)
+timestep 3/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 3/100 > solve > iter 0 > residual norm: 1.1e+06
+timestep 3/100 > solve > iter 1 > residual norm: 1.9e+05 (13%)
+timestep 3/100 > solve > iter 2 > residual norm: 5.4e+03 (38%)
+timestep 3/100 > solve > iter 3 > residual norm: 9.8e+00 (84%)
+timestep 3/100 > solve > iter 4 > residual norm: 6.4e-05 (100%)
+timestep 3/100 > solve > optimal value: 8.6e+07
+timestep 3/100 > phase.png
+timestep 4/100 > energy: 82,656μJ/m (73% mixture, 19% interface, 9% wall)
+timestep 4/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 4/100 > solve > iter 0 > residual norm: 9.9e+05
+timestep 4/100 > solve > iter 1 > residual norm: 1.3e+05 (15%)
+timestep 4/100 > solve > iter 2 > residual norm: 2.5e+03 (43%)
+timestep 4/100 > solve > iter 3 > residual norm: 2.4e+00 (94%)
+timestep 4/100 > solve > iter 4 > residual norm: 4.5e-06 (100%)
+timestep 4/100 > solve > optimal value: 8.0e+07
+timestep 4/100 > phase.png
+timestep 5/100 > energy: 77,415μJ/m (66% mixture, 25% interface, 9% wall)
+timestep 5/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 5/100 > solve > iter 0 > residual norm: 7.9e+05
+timestep 5/100 > solve > iter 1 > residual norm: 7.8e+04 (17%)
+timestep 5/100 > solve > iter 2 > residual norm: 9.6e+02 (49%)
+timestep 5/100 > solve > iter 3 > residual norm: 3.6e-01 (100%)
+timestep 5/100 > solve > optimal value: 7.6e+07
+timestep 5/100 > phase.png
+timestep 6/100 > energy: 74,117μJ/m (61% mixture, 30% interface, 10% wall)
+timestep 6/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 6/100 > solve > iter 0 > residual norm: 6.1e+05
+timestep 6/100 > solve > iter 1 > residual norm: 5.0e+04 (19%)
+timestep 6/100 > solve > iter 2 > residual norm: 4.7e+02 (54%)
+timestep 6/100 > solve > iter 3 > residual norm: 1.3e-01 (100%)
+timestep 6/100 > solve > optimal value: 7.3e+07
+timestep 6/100 > phase.png
+timestep 7/100 > energy: 71,874μJ/m (57% mixture, 33% interface, 10% wall)
+timestep 7/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 7/100 > solve > iter 0 > residual norm: 5.0e+05
+timestep 7/100 > solve > iter 1 > residual norm: 3.7e+04 (20%)
+timestep 7/100 > solve > iter 2 > residual norm: 3.5e+02 (55%)
+timestep 7/100 > solve > iter 3 > residual norm: 9.3e-02 (100%)
+timestep 7/100 > solve > optimal value: 7.1e+07
+timestep 7/100 > phase.png
+timestep 8/100 > energy: 70,163μJ/m (55% mixture, 34% interface, 10% wall)
+timestep 8/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 8/100 > solve > iter 0 > residual norm: 4.4e+05
+timestep 8/100 > solve > iter 1 > residual norm: 2.7e+04 (21%)
+timestep 8/100 > solve > iter 2 > residual norm: 1.7e+02 (61%)
+timestep 8/100 > solve > iter 3 > residual norm: 1.7e-02 (100%)
+timestep 8/100 > solve > optimal value: 6.9e+07
+timestep 8/100 > phase.png
+timestep 9/100 > energy: 68,744μJ/m (54% mixture, 35% interface, 10% wall)
+timestep 9/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 9/100 > solve > iter 0 > residual norm: 4.0e+05
+timestep 9/100 > solve > iter 1 > residual norm: 2.3e+04 (22%)
+timestep 9/100 > solve > iter 2 > residual norm: 1.1e+02 (63%)
+timestep 9/100 > solve > iter 3 > residual norm: 9.0e-03 (100%)
+timestep 9/100 > solve > optimal value: 6.8e+07
+timestep 9/100 > phase.png
+timestep 10/100 > energy: 67,484μJ/m (53% mixture, 36% interface, 11% wall)
+timestep 10/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 10/100 > solve > iter 0 > residual norm: 3.8e+05
+timestep 10/100 > solve > iter 1 > residual norm: 2.4e+04 (22%)
+timestep 10/100 > solve > iter 2 > residual norm: 1.5e+02 (61%)
+timestep 10/100 > solve > iter 3 > residual norm: 1.9e-02 (100%)
+timestep 10/100 > solve > optimal value: 6.7e+07
+timestep 10/100 > phase.png
+timestep 11/100 > energy: 66,313μJ/m (53% mixture, 36% interface, 11% wall)
+timestep 11/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 11/100 > solve > iter 0 > residual norm: 3.6e+05
+timestep 11/100 > solve > iter 1 > residual norm: 2.9e+04 (20%)
+timestep 11/100 > solve > iter 2 > residual norm: 8.0e+02 (48%)
+timestep 11/100 > solve > iter 3 > residual norm: 1.5e+00 (97%)
+timestep 11/100 > solve > iter 4 > residual norm: 6.0e-06 (100%)
+timestep 11/100 > solve > optimal value: 6.6e+07
+timestep 11/100 > phase.png
+timestep 12/100 > energy: 65,255μJ/m (52% mixture, 37% interface, 11% wall)
+timestep 12/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 12/100 > solve > iter 0 > residual norm: 3.4e+05
+timestep 12/100 > solve > iter 1 > residual norm: 1.8e+04 (23%)
+timestep 12/100 > solve > iter 2 > residual norm: 8.6e+01 (65%)
+timestep 12/100 > solve > iter 3 > residual norm: 8.3e-03 (100%)
+timestep 12/100 > solve > optimal value: 6.5e+07
+timestep 12/100 > phase.png
+timestep 13/100 > energy: 64,319μJ/m (52% mixture, 37% interface, 11% wall)
+timestep 13/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 13/100 > solve > iter 0 > residual norm: 3.2e+05
+timestep 13/100 > solve > iter 1 > residual norm: 1.5e+04 (24%)
+timestep 13/100 > solve > iter 2 > residual norm: 6.0e+01 (68%)
+timestep 13/100 > solve > iter 3 > residual norm: 3.5e-03 (100%)
+timestep 13/100 > solve > optimal value: 6.4e+07
+timestep 13/100 > phase.png
+timestep 14/100 > energy: 63,458μJ/m (51% mixture, 37% interface, 11% wall)
+timestep 14/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 14/100 > solve > iter 0 > residual norm: 3.0e+05
+timestep 14/100 > solve > iter 1 > residual norm: 1.4e+04 (24%)
+timestep 14/100 > solve > iter 2 > residual norm: 6.3e+01 (67%)
+timestep 14/100 > solve > iter 3 > residual norm: 3.6e-03 (100%)
+timestep 14/100 > solve > optimal value: 6.3e+07
+timestep 14/100 > phase.png
+timestep 15/100 > energy: 62,642μJ/m (51% mixture, 37% interface, 11% wall)
+timestep 15/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 15/100 > solve > iter 0 > residual norm: 2.9e+05
+timestep 15/100 > solve > iter 1 > residual norm: 1.3e+04 (24%)
+timestep 15/100 > solve > iter 2 > residual norm: 4.7e+01 (69%)
+timestep 15/100 > solve > iter 3 > residual norm: 1.2e-03 (100%)
+timestep 15/100 > solve > optimal value: 6.2e+07
+timestep 15/100 > phase.png
+timestep 16/100 > energy: 61,852μJ/m (51% mixture, 37% interface, 12% wall)
+timestep 16/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 16/100 > solve > iter 0 > residual norm: 2.8e+05
+timestep 16/100 > solve > iter 1 > residual norm: 1.3e+04 (25%)
+timestep 16/100 > solve > iter 2 > residual norm: 4.4e+01 (70%)
+timestep 16/100 > solve > iter 3 > residual norm: 1.6e-03 (100%)
+timestep 16/100 > solve > optimal value: 6.1e+07
+timestep 16/100 > phase.png
+timestep 17/100 > energy: 61,066μJ/m (51% mixture, 37% interface, 12% wall)
+timestep 17/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 17/100 > solve > iter 0 > residual norm: 2.8e+05
+timestep 17/100 > solve > iter 1 > residual norm: 1.3e+04 (24%)
+timestep 17/100 > solve > iter 2 > residual norm: 5.3e+01 (68%)
+timestep 17/100 > solve > iter 3 > residual norm: 3.1e-03 (100%)
+timestep 17/100 > solve > optimal value: 6.1e+07
+timestep 17/100 > phase.png
+timestep 18/100 > energy: 60,257μJ/m (51% mixture, 38% interface, 12% wall)
+timestep 18/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 18/100 > solve > iter 0 > residual norm: 2.9e+05
+timestep 18/100 > solve > iter 1 > residual norm: 1.8e+04 (22%)
+timestep 18/100 > solve > iter 2 > residual norm: 1.5e+02 (60%)
+timestep 18/100 > solve > iter 3 > residual norm: 1.9e-02 (100%)
+timestep 18/100 > solve > optimal value: 6.0e+07
+timestep 18/100 > phase.png
+timestep 19/100 > energy: 59,410μJ/m (50% mixture, 38% interface, 12% wall)
+timestep 19/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 19/100 > solve > iter 0 > residual norm: 3.0e+05
+timestep 19/100 > solve > iter 1 > residual norm: 2.8e+04 (19%)
+timestep 19/100 > solve > iter 2 > residual norm: 5.1e+02 (51%)
+timestep 19/100 > solve > iter 3 > residual norm: 3.2e-01 (100%)
+timestep 19/100 > solve > optimal value: 5.9e+07
+timestep 19/100 > phase.png
+timestep 20/100 > energy: 58,568μJ/m (50% mixture, 38% interface, 12% wall)
+timestep 20/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 20/100 > solve > iter 0 > residual norm: 3.0e+05
+timestep 20/100 > solve > iter 1 > residual norm: 2.1e+04 (21%)
+timestep 20/100 > solve > iter 2 > residual norm: 1.7e+02 (59%)
+timestep 20/100 > solve > iter 3 > residual norm: 1.9e-02 (100%)
+timestep 20/100 > solve > optimal value: 5.8e+07
+timestep 20/100 > phase.png
+timestep 21/100 > energy: 57,782μJ/m (50% mixture, 38% interface, 12% wall)
+timestep 21/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 21/100 > solve > iter 0 > residual norm: 2.8e+05
+timestep 21/100 > solve > iter 1 > residual norm: 1.6e+04 (23%)
+timestep 21/100 > solve > iter 2 > residual norm: 7.3e+01 (66%)
+timestep 21/100 > solve > iter 3 > residual norm: 3.7e-03 (100%)
+timestep 21/100 > solve > optimal value: 5.7e+07
+timestep 21/100 > phase.png
+timestep 22/100 > energy: 57,045μJ/m (50% mixture, 38% interface, 12% wall)
+timestep 22/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 22/100 > solve > iter 0 > residual norm: 2.7e+05
+timestep 22/100 > solve > iter 1 > residual norm: 1.6e+04 (23%)
+timestep 22/100 > solve > iter 2 > residual norm: 1.4e+02 (61%)
+timestep 22/100 > solve > iter 3 > residual norm: 2.1e-02 (100%)
+timestep 22/100 > solve > optimal value: 5.7e+07
+timestep 22/100 > phase.png
+timestep 23/100 > energy: 56,327μJ/m (50% mixture, 38% interface, 13% wall)
+timestep 23/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 23/100 > solve > iter 0 > residual norm: 2.6e+05
+timestep 23/100 > solve > iter 1 > residual norm: 1.7e+04 (22%)
+timestep 23/100 > solve > iter 2 > residual norm: 1.5e+02 (60%)
+timestep 23/100 > solve > iter 3 > residual norm: 2.6e-02 (100%)
+timestep 23/100 > solve > optimal value: 5.6e+07
+timestep 23/100 > phase.png
+timestep 24/100 > energy: 55,611μJ/m (49% mixture, 38% interface, 13% wall)
+timestep 24/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 24/100 > solve > iter 0 > residual norm: 2.5e+05
+timestep 24/100 > solve > iter 1 > residual norm: 2.4e+04 (19%)
+timestep 24/100 > solve > iter 2 > residual norm: 7.1e+02 (47%)
+timestep 24/100 > solve > iter 3 > residual norm: 1.1e+00 (99%)
+timestep 24/100 > solve > iter 4 > residual norm: 2.6e-06 (100%)
+timestep 24/100 > solve > optimal value: 5.5e+07
+timestep 24/100 > phase.png
+timestep 25/100 > energy: 54,965μJ/m (49% mixture, 38% interface, 13% wall)
+timestep 25/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 25/100 > solve > iter 0 > residual norm: 2.4e+05
+timestep 25/100 > solve > iter 1 > residual norm: 1.2e+04 (24%)
+timestep 25/100 > solve > iter 2 > residual norm: 6.3e+01 (67%)
+timestep 25/100 > solve > iter 3 > residual norm: 4.5e-03 (100%)
+timestep 25/100 > solve > optimal value: 5.5e+07
+timestep 25/100 > phase.png
+timestep 26/100 > energy: 54,422μJ/m (49% mixture, 38% interface, 13% wall)
+timestep 26/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 26/100 > solve > iter 0 > residual norm: 2.2e+05
+timestep 26/100 > solve > iter 1 > residual norm: 7.7e+03 (27%)
+timestep 26/100 > solve > iter 2 > residual norm: 1.4e+01 (79%)
+timestep 26/100 > solve > iter 3 > residual norm: 1.1e-04 (100%)
+timestep 26/100 > solve > optimal value: 5.4e+07
+timestep 26/100 > phase.png
+timestep 27/100 > energy: 53,945μJ/m (49% mixture, 38% interface, 13% wall)
+timestep 27/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 27/100 > solve > iter 0 > residual norm: 2.1e+05
+timestep 27/100 > solve > iter 1 > residual norm: 6.5e+03 (28%)
+timestep 27/100 > solve > iter 2 > residual norm: 8.0e+00 (83%)
+timestep 27/100 > solve > iter 3 > residual norm: 2.5e-05 (100%)
+timestep 27/100 > solve > optimal value: 5.4e+07
+timestep 27/100 > phase.png
+timestep 28/100 > energy: 53,506μJ/m (49% mixture, 38% interface, 13% wall)
+timestep 28/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 28/100 > solve > iter 0 > residual norm: 2.0e+05
+timestep 28/100 > solve > iter 1 > residual norm: 6.1e+03 (29%)
+timestep 28/100 > solve > iter 2 > residual norm: 6.8e+00 (84%)
+timestep 28/100 > solve > iter 3 > residual norm: 1.7e-05 (100%)
+timestep 28/100 > solve > optimal value: 5.3e+07
+timestep 28/100 > phase.png
+timestep 29/100 > energy: 53,092μJ/m (49% mixture, 38% interface, 13% wall)
+timestep 29/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 29/100 > solve > iter 0 > residual norm: 1.9e+05
+timestep 29/100 > solve > iter 1 > residual norm: 5.9e+03 (29%)
+timestep 29/100 > solve > iter 2 > residual norm: 6.5e+00 (85%)
+timestep 29/100 > solve > iter 3 > residual norm: 1.7e-05 (100%)
+timestep 29/100 > solve > optimal value: 5.3e+07
+timestep 29/100 > phase.png
+timestep 30/100 > energy: 52,696μJ/m (48% mixture, 38% interface, 13% wall)
+timestep 30/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 30/100 > solve > iter 0 > residual norm: 1.9e+05
+timestep 30/100 > solve > iter 1 > residual norm: 5.6e+03 (29%)
+timestep 30/100 > solve > iter 2 > residual norm: 6.2e+00 (85%)
+timestep 30/100 > solve > iter 3 > residual norm: 1.8e-05 (100%)
+timestep 30/100 > solve > optimal value: 5.3e+07
+timestep 30/100 > phase.png
+timestep 31/100 > energy: 52,319μJ/m (48% mixture, 38% interface, 14% wall)
+timestep 31/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 31/100 > solve > iter 0 > residual norm: 1.8e+05
+timestep 31/100 > solve > iter 1 > residual norm: 5.3e+03 (29%)
+timestep 31/100 > solve > iter 2 > residual norm: 5.6e+00 (86%)
+timestep 31/100 > solve > iter 3 > residual norm: 1.6e-05 (100%)
+timestep 31/100 > solve > optimal value: 5.2e+07
+timestep 31/100 > phase.png
+timestep 32/100 > energy: 51,957μJ/m (48% mixture, 38% interface, 14% wall)
+timestep 32/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 32/100 > solve > iter 0 > residual norm: 1.8e+05
+timestep 32/100 > solve > iter 1 > residual norm: 4.9e+03 (30%)
+timestep 32/100 > solve > iter 2 > residual norm: 4.8e+00 (87%)
+timestep 32/100 > solve > iter 3 > residual norm: 1.1e-05 (100%)
+timestep 32/100 > solve > optimal value: 5.2e+07
+timestep 32/100 > phase.png
+timestep 33/100 > energy: 51,609μJ/m (48% mixture, 38% interface, 14% wall)
+timestep 33/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 33/100 > solve > iter 0 > residual norm: 1.7e+05
+timestep 33/100 > solve > iter 1 > residual norm: 4.6e+03 (30%)
+timestep 33/100 > solve > iter 2 > residual norm: 4.1e+00 (88%)
+timestep 33/100 > solve > iter 3 > residual norm: 6.8e-06 (100%)
+timestep 33/100 > solve > optimal value: 5.1e+07
+timestep 33/100 > phase.png
+timestep 34/100 > energy: 51,271μJ/m (48% mixture, 38% interface, 14% wall)
+timestep 34/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 34/100 > solve > iter 0 > residual norm: 1.7e+05
+timestep 34/100 > solve > iter 1 > residual norm: 4.4e+03 (30%)
+timestep 34/100 > solve > iter 2 > residual norm: 3.6e+00 (89%)
+timestep 34/100 > solve > iter 3 > residual norm: 4.9e-06 (100%)
+timestep 34/100 > solve > optimal value: 5.1e+07
+timestep 34/100 > phase.png
+timestep 35/100 > energy: 50,943μJ/m (48% mixture, 38% interface, 14% wall)
+timestep 35/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 35/100 > solve > iter 0 > residual norm: 1.6e+05
+timestep 35/100 > solve > iter 1 > residual norm: 4.3e+03 (30%)
+timestep 35/100 > solve > iter 2 > residual norm: 3.4e+00 (90%)
+timestep 35/100 > solve > iter 3 > residual norm: 4.1e-06 (100%)
+timestep 35/100 > solve > optimal value: 5.1e+07
+timestep 35/100 > phase.png
+timestep 36/100 > energy: 50,622μJ/m (48% mixture, 38% interface, 14% wall)
+timestep 36/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 36/100 > solve > iter 0 > residual norm: 1.6e+05
+timestep 36/100 > solve > iter 1 > residual norm: 4.3e+03 (30%)
+timestep 36/100 > solve > iter 2 > residual norm: 3.4e+00 (90%)
+timestep 36/100 > solve > iter 3 > residual norm: 4.9e-06 (100%)
+timestep 36/100 > solve > optimal value: 5.0e+07
+timestep 36/100 > phase.png
+timestep 37/100 > energy: 50,308μJ/m (48% mixture, 38% interface, 14% wall)
+timestep 37/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 37/100 > solve > iter 0 > residual norm: 1.6e+05
+timestep 37/100 > solve > iter 1 > residual norm: 4.2e+03 (30%)
+timestep 37/100 > solve > iter 2 > residual norm: 3.9e+00 (89%)
+timestep 37/100 > solve > iter 3 > residual norm: 1.3e-05 (100%)
+timestep 37/100 > solve > optimal value: 5.0e+07
+timestep 37/100 > phase.png
+timestep 38/100 > energy: 49,997μJ/m (48% mixture, 38% interface, 14% wall)
+timestep 38/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 38/100 > solve > iter 0 > residual norm: 1.6e+05
+timestep 38/100 > solve > iter 1 > residual norm: 4.3e+03 (30%)
+timestep 38/100 > solve > iter 2 > residual norm: 5.7e+00 (85%)
+timestep 38/100 > solve > iter 3 > residual norm: 5.5e-05 (100%)
+timestep 38/100 > solve > optimal value: 5.0e+07
+timestep 38/100 > phase.png
+timestep 39/100 > energy: 49,687μJ/m (48% mixture, 38% interface, 14% wall)
+timestep 39/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 39/100 > solve > iter 0 > residual norm: 1.5e+05
+timestep 39/100 > solve > iter 1 > residual norm: 4.5e+03 (30%)
+timestep 39/100 > solve > iter 2 > residual norm: 1.1e+01 (80%)
+timestep 39/100 > solve > iter 3 > residual norm: 3.2e-04 (100%)
+timestep 39/100 > solve > optimal value: 5.0e+07
+timestep 39/100 > phase.png
+timestep 40/100 > energy: 49,370μJ/m (48% mixture, 38% interface, 14% wall)
+timestep 40/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 40/100 > solve > iter 0 > residual norm: 1.5e+05
+timestep 40/100 > solve > iter 1 > residual norm: 5.3e+03 (28%)
+timestep 40/100 > solve > iter 2 > residual norm: 2.4e+01 (73%)
+timestep 40/100 > solve > iter 3 > residual norm: 1.8e-03 (100%)
+timestep 40/100 > solve > optimal value: 4.9e+07
+timestep 40/100 > phase.png
+timestep 41/100 > energy: 49,034μJ/m (48% mixture, 38% interface, 14% wall)
+timestep 41/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 41/100 > solve > iter 0 > residual norm: 1.6e+05
+timestep 41/100 > solve > iter 1 > residual norm: 6.4e+03 (27%)
+timestep 41/100 > solve > iter 2 > residual norm: 2.8e+01 (72%)
+timestep 41/100 > solve > iter 3 > residual norm: 8.9e-04 (100%)
+timestep 41/100 > solve > optimal value: 4.9e+07
+timestep 41/100 > phase.png
+timestep 42/100 > energy: 48,663μJ/m (48% mixture, 38% interface, 14% wall)
+timestep 42/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 42/100 > solve > iter 0 > residual norm: 1.7e+05
+timestep 42/100 > solve > iter 1 > residual norm: 1.3e+04 (22%)
+timestep 42/100 > solve > iter 2 > residual norm: 1.8e+02 (57%)
+timestep 42/100 > solve > iter 3 > residual norm: 6.7e-02 (100%)
+timestep 42/100 > solve > optimal value: 4.8e+07
+timestep 42/100 > phase.png
+timestep 43/100 > energy: 48,240μJ/m (48% mixture, 38% interface, 15% wall)
+timestep 43/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 43/100 > solve > iter 0 > residual norm: 1.8e+05
+timestep 43/100 > solve > iter 1 > residual norm: 1.9e+04 (19%)
+timestep 43/100 > solve > iter 2 > residual norm: 4.6e+02 (49%)
+timestep 43/100 > solve > iter 3 > residual norm: 4.5e-01 (100%)
+timestep 43/100 > solve > optimal value: 4.8e+07
+timestep 43/100 > phase.png
+timestep 44/100 > energy: 47,791μJ/m (48% mixture, 38% interface, 15% wall)
+timestep 44/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 44/100 > solve > iter 0 > residual norm: 1.9e+05
+timestep 44/100 > solve > iter 1 > residual norm: 2.1e+04 (18%)
+timestep 44/100 > solve > iter 2 > residual norm: 2.8e+02 (54%)
+timestep 44/100 > solve > iter 3 > residual norm: 7.3e-02 (100%)
+timestep 44/100 > solve > optimal value: 4.8e+07
+timestep 44/100 > phase.png
+timestep 45/100 > energy: 47,335μJ/m (47% mixture, 38% interface, 15% wall)
+timestep 45/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 45/100 > solve > iter 0 > residual norm: 2.0e+05
+timestep 45/100 > solve > iter 1 > residual norm: 2.9e+04 (16%)
+timestep 45/100 > solve > iter 2 > residual norm: 6.8e+02 (46%)
+timestep 45/100 > solve > iter 3 > residual norm: 5.4e-01 (100%)
+timestep 45/100 > solve > optimal value: 4.7e+07
+timestep 45/100 > phase.png
+timestep 46/100 > energy: 46,938μJ/m (47% mixture, 38% interface, 15% wall)
+timestep 46/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 46/100 > solve > iter 0 > residual norm: 1.7e+05
+timestep 46/100 > solve > iter 1 > residual norm: 1.1e+04 (23%)
+timestep 46/100 > solve > iter 2 > residual norm: 6.1e+01 (66%)
+timestep 46/100 > solve > iter 3 > residual norm: 2.9e-03 (100%)
+timestep 46/100 > solve > optimal value: 4.7e+07
+timestep 46/100 > phase.png
+timestep 47/100 > energy: 46,621μJ/m (47% mixture, 38% interface, 15% wall)
+timestep 47/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 47/100 > solve > iter 0 > residual norm: 1.5e+05
+timestep 47/100 > solve > iter 1 > residual norm: 5.6e+03 (28%)
+timestep 47/100 > solve > iter 2 > residual norm: 1.1e+01 (80%)
+timestep 47/100 > solve > iter 3 > residual norm: 1.2e-04 (100%)
+timestep 47/100 > solve > optimal value: 4.6e+07
+timestep 47/100 > phase.png
+timestep 48/100 > energy: 46,355μJ/m (47% mixture, 38% interface, 15% wall)
+timestep 48/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 48/100 > solve > iter 0 > residual norm: 1.4e+05
+timestep 48/100 > solve > iter 1 > residual norm: 4.0e+03 (30%)
+timestep 48/100 > solve > iter 2 > residual norm: 5.1e+00 (86%)
+timestep 48/100 > solve > iter 3 > residual norm: 2.7e-05 (100%)
+timestep 48/100 > solve > optimal value: 4.6e+07
+timestep 48/100 > phase.png
+timestep 49/100 > energy: 46,118μJ/m (47% mixture, 38% interface, 15% wall)
+timestep 49/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 49/100 > solve > iter 0 > residual norm: 1.3e+05
+timestep 49/100 > solve > iter 1 > residual norm: 3.6e+03 (31%)
+timestep 49/100 > solve > iter 2 > residual norm: 4.3e+00 (88%)
+timestep 49/100 > solve > iter 3 > residual norm: 3.0e-05 (100%)
+timestep 49/100 > solve > optimal value: 4.6e+07
+timestep 49/100 > phase.png
+timestep 50/100 > energy: 45,894μJ/m (47% mixture, 38% interface, 15% wall)
+timestep 50/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 50/100 > solve > iter 0 > residual norm: 1.3e+05
+timestep 50/100 > solve > iter 1 > residual norm: 4.3e+03 (29%)
+timestep 50/100 > solve > iter 2 > residual norm: 2.4e+01 (73%)
+timestep 50/100 > solve > iter 3 > residual norm: 1.9e-03 (100%)
+timestep 50/100 > solve > optimal value: 4.6e+07
+timestep 50/100 > phase.png
+timestep 51/100 > energy: 45,679μJ/m (47% mixture, 38% interface, 15% wall)
+timestep 51/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 51/100 > solve > iter 0 > residual norm: 1.3e+05
+timestep 51/100 > solve > iter 1 > residual norm: 4.7e+03 (28%)
+timestep 51/100 > solve > iter 2 > residual norm: 3.1e+01 (71%)
+timestep 51/100 > solve > iter 3 > residual norm: 2.7e-03 (100%)
+timestep 51/100 > solve > optimal value: 4.6e+07
+timestep 51/100 > phase.png
+timestep 52/100 > energy: 45,471μJ/m (47% mixture, 38% interface, 15% wall)
+timestep 52/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 52/100 > solve > iter 0 > residual norm: 1.3e+05
+timestep 52/100 > solve > iter 1 > residual norm: 4.0e+03 (29%)
+timestep 52/100 > solve > iter 2 > residual norm: 1.4e+01 (78%)
+timestep 52/100 > solve > iter 3 > residual norm: 4.2e-04 (100%)
+timestep 52/100 > solve > optimal value: 4.5e+07
+timestep 52/100 > phase.png
+timestep 53/100 > energy: 45,271μJ/m (47% mixture, 38% interface, 15% wall)
+timestep 53/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 53/100 > solve > iter 0 > residual norm: 1.2e+05
+timestep 53/100 > solve > iter 1 > residual norm: 3.3e+03 (31%)
+timestep 53/100 > solve > iter 2 > residual norm: 4.9e+00 (87%)
+timestep 53/100 > solve > iter 3 > residual norm: 3.8e-05 (100%)
+timestep 53/100 > solve > optimal value: 4.5e+07
+timestep 53/100 > phase.png
+timestep 54/100 > energy: 45,079μJ/m (46% mixture, 38% interface, 16% wall)
+timestep 54/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 54/100 > solve > iter 0 > residual norm: 1.2e+05
+timestep 54/100 > solve > iter 1 > residual norm: 2.9e+03 (32%)
+timestep 54/100 > solve > iter 2 > residual norm: 2.5e+00 (92%)
+timestep 54/100 > solve > iter 3 > residual norm: 5.0e-06 (100%)
+timestep 54/100 > solve > optimal value: 4.5e+07
+timestep 54/100 > phase.png
+timestep 55/100 > energy: 44,893μJ/m (46% mixture, 38% interface, 16% wall)
+timestep 55/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 55/100 > solve > iter 0 > residual norm: 1.2e+05
+timestep 55/100 > solve > iter 1 > residual norm: 2.9e+03 (32%)
+timestep 55/100 > solve > iter 2 > residual norm: 2.5e+00 (92%)
+timestep 55/100 > solve > iter 3 > residual norm: 4.5e-06 (100%)
+timestep 55/100 > solve > optimal value: 4.5e+07
+timestep 55/100 > phase.png
+timestep 56/100 > energy: 44,711μJ/m (46% mixture, 38% interface, 16% wall)
+timestep 56/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 56/100 > solve > iter 0 > residual norm: 1.2e+05
+timestep 56/100 > solve > iter 1 > residual norm: 2.9e+03 (32%)
+timestep 56/100 > solve > iter 2 > residual norm: 3.4e+00 (90%)
+timestep 56/100 > solve > iter 3 > residual norm: 1.1e-05 (100%)
+timestep 56/100 > solve > optimal value: 4.5e+07
+timestep 56/100 > phase.png
+timestep 57/100 > energy: 44,531μJ/m (46% mixture, 38% interface, 16% wall)
+timestep 57/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 57/100 > solve > iter 0 > residual norm: 1.2e+05
+timestep 57/100 > solve > iter 1 > residual norm: 3.1e+03 (31%)
+timestep 57/100 > solve > iter 2 > residual norm: 5.3e+00 (86%)
+timestep 57/100 > solve > iter 3 > residual norm: 3.3e-05 (100%)
+timestep 57/100 > solve > optimal value: 4.4e+07
+timestep 57/100 > phase.png
+timestep 58/100 > energy: 44,352μJ/m (46% mixture, 38% interface, 16% wall)
+timestep 58/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 58/100 > solve > iter 0 > residual norm: 1.2e+05
+timestep 58/100 > solve > iter 1 > residual norm: 3.5e+03 (30%)
+timestep 58/100 > solve > iter 2 > residual norm: 1.0e+01 (80%)
+timestep 58/100 > solve > iter 3 > residual norm: 1.4e-04 (100%)
+timestep 58/100 > solve > optimal value: 4.4e+07
+timestep 58/100 > phase.png
+timestep 59/100 > energy: 44,170μJ/m (46% mixture, 38% interface, 16% wall)
+timestep 59/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 59/100 > solve > iter 0 > residual norm: 1.2e+05
+timestep 59/100 > solve > iter 1 > residual norm: 4.4e+03 (28%)
+timestep 59/100 > solve > iter 2 > residual norm: 2.1e+01 (74%)
+timestep 59/100 > solve > iter 3 > residual norm: 6.7e-04 (100%)
+timestep 59/100 > solve > optimal value: 4.4e+07
+timestep 59/100 > phase.png
+timestep 60/100 > energy: 43,980μJ/m (46% mixture, 38% interface, 16% wall)
+timestep 60/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 60/100 > solve > iter 0 > residual norm: 1.3e+05
+timestep 60/100 > solve > iter 1 > residual norm: 6.1e+03 (26%)
+timestep 60/100 > solve > iter 2 > residual norm: 3.9e+01 (69%)
+timestep 60/100 > solve > iter 3 > residual norm: 2.1e-03 (100%)
+timestep 60/100 > solve > optimal value: 4.4e+07
+timestep 60/100 > phase.png
+timestep 61/100 > energy: 43,771μJ/m (46% mixture, 38% interface, 16% wall)
+timestep 61/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 61/100 > solve > iter 0 > residual norm: 1.4e+05
+timestep 61/100 > solve > iter 1 > residual norm: 6.8e+03 (26%)
+timestep 61/100 > solve > iter 2 > residual norm: 1.6e+01 (76%)
+timestep 61/100 > solve > iter 3 > residual norm: 2.2e-04 (100%)
+timestep 61/100 > solve > optimal value: 4.4e+07
+timestep 61/100 > phase.png
+timestep 62/100 > energy: 43,520μJ/m (46% mixture, 38% interface, 16% wall)
+timestep 62/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 62/100 > solve > iter 0 > residual norm: 1.6e+05
+timestep 62/100 > solve > iter 1 > residual norm: 2.4e+04 (16%)
+timestep 62/100 > solve > iter 2 > residual norm: 5.0e+02 (48%)
+timestep 62/100 > solve > iter 3 > residual norm: 2.6e-01 (100%)
+timestep 62/100 > solve > optimal value: 4.3e+07
+timestep 62/100 > phase.png
+timestep 63/100 > energy: 43,229μJ/m (46% mixture, 38% interface, 16% wall)
+timestep 63/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 63/100 > solve > iter 0 > residual norm: 1.7e+05
+timestep 63/100 > solve > iter 1 > residual norm: 2.8e+04 (15%)
+timestep 63/100 > solve > iter 2 > residual norm: 5.5e+02 (48%)
+timestep 63/100 > solve > iter 3 > residual norm: 2.8e-01 (100%)
+timestep 63/100 > solve > optimal value: 4.3e+07
+timestep 63/100 > phase.png
+timestep 64/100 > energy: 42,977μJ/m (46% mixture, 38% interface, 16% wall)
+timestep 64/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 64/100 > solve > iter 0 > residual norm: 1.4e+05
+timestep 64/100 > solve > iter 1 > residual norm: 1.0e+04 (22%)
+timestep 64/100 > solve > iter 2 > residual norm: 4.6e+01 (68%)
+timestep 64/100 > solve > iter 3 > residual norm: 1.4e-03 (100%)
+timestep 64/100 > solve > optimal value: 4.3e+07
+timestep 64/100 > phase.png
+timestep 65/100 > energy: 42,782μJ/m (46% mixture, 38% interface, 16% wall)
+timestep 65/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 65/100 > solve > iter 0 > residual norm: 1.2e+05
+timestep 65/100 > solve > iter 1 > residual norm: 4.8e+03 (28%)
+timestep 65/100 > solve > iter 2 > residual norm: 1.4e+01 (77%)
+timestep 65/100 > solve > iter 3 > residual norm: 3.0e-04 (100%)
+timestep 65/100 > solve > optimal value: 4.3e+07
+timestep 65/100 > phase.png
+timestep 66/100 > energy: 42,619μJ/m (46% mixture, 38% interface, 16% wall)
+timestep 66/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 66/100 > solve > iter 0 > residual norm: 1.1e+05
+timestep 66/100 > solve > iter 1 > residual norm: 4.0e+03 (28%)
+timestep 66/100 > solve > iter 2 > residual norm: 1.6e+01 (76%)
+timestep 66/100 > solve > iter 3 > residual norm: 3.9e-04 (100%)
+timestep 66/100 > solve > optimal value: 4.3e+07
+timestep 66/100 > phase.png
+timestep 67/100 > energy: 42,474μJ/m (46% mixture, 38% interface, 17% wall)
+timestep 67/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 67/100 > solve > iter 0 > residual norm: 1.0e+05
+timestep 67/100 > solve > iter 1 > residual norm: 3.3e+03 (30%)
+timestep 67/100 > solve > iter 2 > residual norm: 1.0e+01 (80%)
+timestep 67/100 > solve > iter 3 > residual norm: 1.3e-04 (100%)
+timestep 67/100 > solve > optimal value: 4.2e+07
+timestep 67/100 > phase.png
+timestep 68/100 > energy: 42,341μJ/m (46% mixture, 38% interface, 17% wall)
+timestep 68/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 68/100 > solve > iter 0 > residual norm: 9.6e+04
+timestep 68/100 > solve > iter 1 > residual norm: 2.6e+03 (31%)
+timestep 68/100 > solve > iter 2 > residual norm: 4.9e+00 (86%)
+timestep 68/100 > solve > iter 3 > residual norm: 2.8e-05 (100%)
+timestep 68/100 > solve > optimal value: 4.2e+07
+timestep 68/100 > phase.png
+timestep 69/100 > energy: 42,218μJ/m (45% mixture, 38% interface, 17% wall)
+timestep 69/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 69/100 > solve > iter 0 > residual norm: 9.2e+04
+timestep 69/100 > solve > iter 1 > residual norm: 2.2e+03 (33%)
+timestep 69/100 > solve > iter 2 > residual norm: 2.6e+00 (92%)
+timestep 69/100 > solve > iter 3 > residual norm: 7.0e-06 (100%)
+timestep 69/100 > solve > optimal value: 4.2e+07
+timestep 69/100 > phase.png
+timestep 70/100 > energy: 42,101μJ/m (45% mixture, 38% interface, 17% wall)
+timestep 70/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 70/100 > solve > iter 0 > residual norm: 8.8e+04
+timestep 70/100 > solve > iter 1 > residual norm: 1.9e+03 (34%)
+timestep 70/100 > solve > iter 2 > residual norm: 1.5e+00 (97%)
+timestep 70/100 > solve > iter 3 > residual norm: 2.0e-06 (100%)
+timestep 70/100 > solve > optimal value: 4.2e+07
+timestep 70/100 > phase.png
+timestep 71/100 > energy: 41,991μJ/m (45% mixture, 38% interface, 17% wall)
+timestep 71/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 71/100 > solve > iter 0 > residual norm: 8.5e+04
+timestep 71/100 > solve > iter 1 > residual norm: 1.6e+03 (35%)
+timestep 71/100 > solve > iter 2 > residual norm: 8.7e-01 (100%)
+timestep 71/100 > solve > optimal value: 4.2e+07
+timestep 71/100 > phase.png
+timestep 72/100 > energy: 41,886μJ/m (45% mixture, 38% interface, 17% wall)
+timestep 72/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 72/100 > solve > iter 0 > residual norm: 8.3e+04
+timestep 72/100 > solve > iter 1 > residual norm: 1.4e+03 (36%)
+timestep 72/100 > solve > iter 2 > residual norm: 5.8e-01 (100%)
+timestep 72/100 > solve > optimal value: 4.2e+07
+timestep 72/100 > phase.png
+timestep 73/100 > energy: 41,785μJ/m (45% mixture, 38% interface, 17% wall)
+timestep 73/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 73/100 > solve > iter 0 > residual norm: 8.1e+04
+timestep 73/100 > solve > iter 1 > residual norm: 1.3e+03 (36%)
+timestep 73/100 > solve > iter 2 > residual norm: 4.5e-01 (100%)
+timestep 73/100 > solve > optimal value: 4.2e+07
+timestep 73/100 > phase.png
+timestep 74/100 > energy: 41,687μJ/m (45% mixture, 38% interface, 17% wall)
+timestep 74/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 74/100 > solve > iter 0 > residual norm: 7.9e+04
+timestep 74/100 > solve > iter 1 > residual norm: 1.2e+03 (37%)
+timestep 74/100 > solve > iter 2 > residual norm: 3.8e-01 (100%)
+timestep 74/100 > solve > optimal value: 4.2e+07
+timestep 74/100 > phase.png
+timestep 75/100 > energy: 41,592μJ/m (45% mixture, 38% interface, 17% wall)
+timestep 75/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 75/100 > solve > iter 0 > residual norm: 7.7e+04
+timestep 75/100 > solve > iter 1 > residual norm: 1.2e+03 (37%)
+timestep 75/100 > solve > iter 2 > residual norm: 3.5e-01 (100%)
+timestep 75/100 > solve > optimal value: 4.2e+07
+timestep 75/100 > phase.png
+timestep 76/100 > energy: 41,500μJ/m (45% mixture, 38% interface, 17% wall)
+timestep 76/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 76/100 > solve > iter 0 > residual norm: 7.6e+04
+timestep 76/100 > solve > iter 1 > residual norm: 1.1e+03 (37%)
+timestep 76/100 > solve > iter 2 > residual norm: 3.3e-01 (100%)
+timestep 76/100 > solve > optimal value: 4.1e+07
+timestep 76/100 > phase.png
+timestep 77/100 > energy: 41,409μJ/m (45% mixture, 38% interface, 17% wall)
+timestep 77/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 77/100 > solve > iter 0 > residual norm: 7.5e+04
+timestep 77/100 > solve > iter 1 > residual norm: 1.1e+03 (38%)
+timestep 77/100 > solve > iter 2 > residual norm: 3.1e-01 (100%)
+timestep 77/100 > solve > optimal value: 4.1e+07
+timestep 77/100 > phase.png
+timestep 78/100 > energy: 41,321μJ/m (45% mixture, 38% interface, 17% wall)
+timestep 78/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 78/100 > solve > iter 0 > residual norm: 7.4e+04
+timestep 78/100 > solve > iter 1 > residual norm: 1.1e+03 (38%)
+timestep 78/100 > solve > iter 2 > residual norm: 3.0e-01 (100%)
+timestep 78/100 > solve > optimal value: 4.1e+07
+timestep 78/100 > phase.png
+timestep 79/100 > energy: 41,234μJ/m (45% mixture, 38% interface, 17% wall)
+timestep 79/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 79/100 > solve > iter 0 > residual norm: 7.4e+04
+timestep 79/100 > solve > iter 1 > residual norm: 1.1e+03 (38%)
+timestep 79/100 > solve > iter 2 > residual norm: 2.8e-01 (100%)
+timestep 79/100 > solve > optimal value: 4.1e+07
+timestep 79/100 > phase.png
+timestep 80/100 > energy: 41,148μJ/m (45% mixture, 38% interface, 17% wall)
+timestep 80/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 80/100 > solve > iter 0 > residual norm: 7.3e+04
+timestep 80/100 > solve > iter 1 > residual norm: 1.0e+03 (38%)
+timestep 80/100 > solve > iter 2 > residual norm: 2.6e-01 (100%)
+timestep 80/100 > solve > optimal value: 4.1e+07
+timestep 80/100 > phase.png
+timestep 81/100 > energy: 41,063μJ/m (45% mixture, 38% interface, 17% wall)
+timestep 81/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 81/100 > solve > iter 0 > residual norm: 7.3e+04
+timestep 81/100 > solve > iter 1 > residual norm: 1.0e+03 (38%)
+timestep 81/100 > solve > iter 2 > residual norm: 2.5e-01 (100%)
+timestep 81/100 > solve > optimal value: 4.1e+07
+timestep 81/100 > phase.png
+timestep 82/100 > energy: 40,979μJ/m (45% mixture, 38% interface, 17% wall)
+timestep 82/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 82/100 > solve > iter 0 > residual norm: 7.3e+04
+timestep 82/100 > solve > iter 1 > residual norm: 9.9e+02 (38%)
+timestep 82/100 > solve > iter 2 > residual norm: 2.5e-01 (100%)
+timestep 82/100 > solve > optimal value: 4.1e+07
+timestep 82/100 > phase.png
+timestep 83/100 > energy: 40,896μJ/m (45% mixture, 38% interface, 17% wall)
+timestep 83/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 83/100 > solve > iter 0 > residual norm: 7.2e+04
+timestep 83/100 > solve > iter 1 > residual norm: 1.0e+03 (38%)
+timestep 83/100 > solve > iter 2 > residual norm: 2.6e-01 (100%)
+timestep 83/100 > solve > optimal value: 4.1e+07
+timestep 83/100 > phase.png
+timestep 84/100 > energy: 40,813μJ/m (45% mixture, 38% interface, 17% wall)
+timestep 84/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 84/100 > solve > iter 0 > residual norm: 7.2e+04
+timestep 84/100 > solve > iter 1 > residual norm: 1.0e+03 (38%)
+timestep 84/100 > solve > iter 2 > residual norm: 2.9e-01 (100%)
+timestep 84/100 > solve > optimal value: 4.1e+07
+timestep 84/100 > phase.png
+timestep 85/100 > energy: 40,731μJ/m (45% mixture, 38% interface, 17% wall)
+timestep 85/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 85/100 > solve > iter 0 > residual norm: 7.2e+04
+timestep 85/100 > solve > iter 1 > residual norm: 1.0e+03 (38%)
+timestep 85/100 > solve > iter 2 > residual norm: 3.3e-01 (100%)
+timestep 85/100 > solve > optimal value: 4.1e+07
+timestep 85/100 > phase.png
+timestep 86/100 > energy: 40,649μJ/m (45% mixture, 38% interface, 17% wall)
+timestep 86/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 86/100 > solve > iter 0 > residual norm: 7.1e+04
+timestep 86/100 > solve > iter 1 > residual norm: 1.1e+03 (38%)
+timestep 86/100 > solve > iter 2 > residual norm: 3.7e-01 (100%)
+timestep 86/100 > solve > optimal value: 4.1e+07
+timestep 86/100 > phase.png
+timestep 87/100 > energy: 40,569μJ/m (45% mixture, 38% interface, 17% wall)
+timestep 87/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 87/100 > solve > iter 0 > residual norm: 7.1e+04
+timestep 87/100 > solve > iter 1 > residual norm: 1.1e+03 (38%)
+timestep 87/100 > solve > iter 2 > residual norm: 3.8e-01 (100%)
+timestep 87/100 > solve > optimal value: 4.1e+07
+timestep 87/100 > phase.png
+timestep 88/100 > energy: 40,489μJ/m (45% mixture, 38% interface, 17% wall)
+timestep 88/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 88/100 > solve > iter 0 > residual norm: 7.0e+04
+timestep 88/100 > solve > iter 1 > residual norm: 1.0e+03 (38%)
+timestep 88/100 > solve > iter 2 > residual norm: 3.6e-01 (100%)
+timestep 88/100 > solve > optimal value: 4.0e+07
+timestep 88/100 > phase.png
+timestep 89/100 > energy: 40,411μJ/m (45% mixture, 38% interface, 17% wall)
+timestep 89/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 89/100 > solve > iter 0 > residual norm: 6.9e+04
+timestep 89/100 > solve > iter 1 > residual norm: 1.0e+03 (38%)
+timestep 89/100 > solve > iter 2 > residual norm: 3.1e-01 (100%)
+timestep 89/100 > solve > optimal value: 4.0e+07
+timestep 89/100 > phase.png
+timestep 90/100 > energy: 40,334μJ/m (45% mixture, 38% interface, 17% wall)
+timestep 90/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 90/100 > solve > iter 0 > residual norm: 6.7e+04
+timestep 90/100 > solve > iter 1 > residual norm: 9.5e+02 (38%)
+timestep 90/100 > solve > iter 2 > residual norm: 2.6e-01 (100%)
+timestep 90/100 > solve > optimal value: 4.0e+07
+timestep 90/100 > phase.png
+timestep 91/100 > energy: 40,259μJ/m (45% mixture, 38% interface, 18% wall)
+timestep 91/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 91/100 > solve > iter 0 > residual norm: 6.6e+04
+timestep 91/100 > solve > iter 1 > residual norm: 9.0e+02 (39%)
+timestep 91/100 > solve > iter 2 > residual norm: 2.2e-01 (100%)
+timestep 91/100 > solve > optimal value: 4.0e+07
+timestep 91/100 > phase.png
+timestep 92/100 > energy: 40,185μJ/m (45% mixture, 38% interface, 18% wall)
+timestep 92/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 92/100 > solve > iter 0 > residual norm: 6.5e+04
+timestep 92/100 > solve > iter 1 > residual norm: 8.6e+02 (39%)
+timestep 92/100 > solve > iter 2 > residual norm: 1.9e-01 (100%)
+timestep 92/100 > solve > optimal value: 4.0e+07
+timestep 92/100 > phase.png
+timestep 93/100 > energy: 40,113μJ/m (45% mixture, 38% interface, 18% wall)
+timestep 93/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 93/100 > solve > iter 0 > residual norm: 6.4e+04
+timestep 93/100 > solve > iter 1 > residual norm: 8.3e+02 (39%)
+timestep 93/100 > solve > iter 2 > residual norm: 1.7e-01 (100%)
+timestep 93/100 > solve > optimal value: 4.0e+07
+timestep 93/100 > phase.png
+timestep 94/100 > energy: 40,042μJ/m (45% mixture, 38% interface, 18% wall)
+timestep 94/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 94/100 > solve > iter 0 > residual norm: 6.4e+04
+timestep 94/100 > solve > iter 1 > residual norm: 8.0e+02 (40%)
+timestep 94/100 > solve > iter 2 > residual norm: 1.5e-01 (100%)
+timestep 94/100 > solve > optimal value: 4.0e+07
+timestep 94/100 > phase.png
+timestep 95/100 > energy: 39,971μJ/m (45% mixture, 38% interface, 18% wall)
+timestep 95/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 95/100 > solve > iter 0 > residual norm: 6.3e+04
+timestep 95/100 > solve > iter 1 > residual norm: 7.8e+02 (40%)
+timestep 95/100 > solve > iter 2 > residual norm: 1.4e-01 (100%)
+timestep 95/100 > solve > optimal value: 4.0e+07
+timestep 95/100 > phase.png
+timestep 96/100 > energy: 39,902μJ/m (45% mixture, 38% interface, 18% wall)
+timestep 96/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 96/100 > solve > iter 0 > residual norm: 6.2e+04
+timestep 96/100 > solve > iter 1 > residual norm: 7.6e+02 (40%)
+timestep 96/100 > solve > iter 2 > residual norm: 1.3e-01 (100%)
+timestep 96/100 > solve > optimal value: 4.0e+07
+timestep 96/100 > phase.png
+timestep 97/100 > energy: 39,834μJ/m (45% mixture, 38% interface, 18% wall)
+timestep 97/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 97/100 > solve > iter 0 > residual norm: 6.2e+04
+timestep 97/100 > solve > iter 1 > residual norm: 7.5e+02 (40%)
+timestep 97/100 > solve > iter 2 > residual norm: 1.2e-01 (100%)
+timestep 97/100 > solve > optimal value: 4.0e+07
+timestep 97/100 > phase.png
+timestep 98/100 > energy: 39,766μJ/m (45% mixture, 38% interface, 18% wall)
+timestep 98/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 98/100 > solve > iter 0 > residual norm: 6.2e+04
+timestep 98/100 > solve > iter 1 > residual norm: 7.4e+02 (40%)
+timestep 98/100 > solve > iter 2 > residual norm: 1.2e-01 (100%)
+timestep 98/100 > solve > optimal value: 4.0e+07
+timestep 98/100 > phase.png
+timestep 99/100 > energy: 39,698μJ/m (45% mixture, 38% interface, 18% wall)
+timestep 99/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 99/100 > solve > iter 0 > residual norm: 6.1e+04
+timestep 99/100 > solve > iter 1 > residual norm: 7.3e+02 (40%)
+timestep 99/100 > solve > iter 2 > residual norm: 1.2e-01 (100%)
+timestep 99/100 > solve > optimal value: 4.0e+07
+timestep 99/100 > phase.png
+timestep 100/100 > energy: 39,632μJ/m (45% mixture, 38% interface, 18% wall)
+timestep 100/100 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 100/100 > solve > iter 0 > residual norm: 6.1e+04
+timestep 100/100 > solve > iter 1 > residual norm: 7.3e+02 (40%)
+timestep 100/100 > solve > iter 2 > residual norm: 1.1e-01 (100%)
+timestep 100/100 > solve > optimal value: 4.0e+07
+timestep 100/100 > phase.png
+finish 2025-09-28 16:53:50, elapsed 0:54
+log written to: file:///home/codex/Projects/CH2-gastruloid/custom-script/perf-tests/parallel-tests-long/base-1core/log.html
+real 55.02
+user 49.82
+sys 5.19

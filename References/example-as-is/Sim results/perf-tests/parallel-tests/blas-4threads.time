@@ -1,0 +1,143 @@
+writing log to: file:///home/codex/Projects/CH2-gastruloid/custom-script/perf-tests/parallel-tests/blas-4threads/log.html
+NUTILS 9.1 "Jook-Sing"
+arguments > size=10cm
+arguments > epsilon=1mm
+arguments > mobility=1mL*s/kg
+arguments > stens=50mN/m
+arguments > wtensn=30mN/m
+arguments > wtensp=20mN/m
+arguments > nelems=50
+arguments > etype=rectilinear
+arguments > degree=1
+arguments > timestep=0.1s
+arguments > tol=1nJ/m
+arguments > endtime=1s
+arguments > seed=0
+arguments > circle=True
+arguments > stable=True
+arguments > showflux=False
+start 2025-09-28 16:48:26
+mesh is too coarse, consider increasing nelems to 100
+contact angle: 78°
+factor > analysing function of φ
+factor > constructing sparse polynomial C1 + C2 φ^2 + C3 φ^4
+factor > monomial 1/3 > 1 coefficients for scalar array (100.0% full)
+factor > monomial 2/3 > 22,801 coefficients for (np.int64(2601), np.int64(2601)) array (0.3% full)
+factor > monomial 3/3 > 564,001 coefficients for (np.int64(2601), np.int64(2601), np.int64(2601), np.int64(2601)) array (0.0% full)
+factor > factored function contains 586,803 coefficients (4MB)
+factor > analysing function of φ
+factor > constructing sparse polynomial C1 φ^2
+factor > monomial 1/1 > 22,801 coefficients for (np.int64(2601), np.int64(2601)) array (0.3% full)
+factor > factored function contains 22,801 coefficients (0MB)
+factor > analysing function of φ
+factor > constructing sparse polynomial C1 + C2 φ
+factor > monomial 1/2 > 1 coefficients for scalar array (100.0% full)
+factor > monomial 2/2 > 200 coefficients for (np.int64(2601),) array (7.7% full)
+factor > factored function contains 201 coefficients (0MB)
+factor > analysing function of φ, η, φ0, dt
+factor > constructing sparse polynomial C1 φ φ0 + C2 φ^2 + C3 η φ + C4 η φ0 + C5 φ0^2 + C6 dt η^2 + C7 φ φ0^3 + C8 φ^4 + C9 φ^3 φ0 + C10 φ^2 φ0^2 + C11 φ0^4
+factor > monomial 1/11 > 22,801 coefficients for (np.int64(2601), np.int64(2601)) array (0.3% full)
+factor > monomial 2/11 > 22,801 coefficients for (np.int64(2601), np.int64(2601)) array (0.3% full)
+factor > monomial 3/11 > 22,801 coefficients for (np.int64(2601), np.int64(2601)) array (0.3% full)
+factor > monomial 4/11 > 22,801 coefficients for (np.int64(2601), np.int64(2601)) array (0.3% full)
+factor > monomial 5/11 > 22,801 coefficients for (np.int64(2601), np.int64(2601)) array (0.3% full)
+factor > monomial 6/11 > 22,801 coefficients for (np.int64(2601), np.int64(2601)) array (0.3% full)
+factor > monomial 7/11 > 0 coefficients for (np.int64(2601), np.int64(2601), np.int64(2601), np.int64(2601)) array (0.0% full)
+factor > monomial 8/11 > 564,001 coefficients for (np.int64(2601), np.int64(2601), np.int64(2601), np.int64(2601)) array (0.0% full)
+factor > monomial 9/11 > 564,001 coefficients for (np.int64(2601), np.int64(2601), np.int64(2601), np.int64(2601)) array (0.0% full)
+factor > monomial 10/11 > 564,001 coefficients for (np.int64(2601), np.int64(2601), np.int64(2601), np.int64(2601)) array (0.0% full)
+factor > monomial 11/11 > 564,001 coefficients for (np.int64(2601), np.int64(2601), np.int64(2601), np.int64(2601)) array (0.0% full)
+factor > factored function contains 2,392,810 coefficients (18MB)
+factor > analysing function of φ
+factor > constructing sparse polynomial C1 φ
+factor > monomial 1/1 > 160,000 coefficients for (np.int64(62500), np.int64(2601)) array (0.1% full)
+factor > factored function contains 160,000 coefficients (1MB)
+timestep 1/10 > energy: 140,149μJ/m (58% mixture, 37% interface, 6% wall)
+timestep 1/10 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 1/10 > solve > iter 0 > residual norm: 5.3e+06
+timestep 1/10 > solve > iter 1 > residual norm: 2.4e+05 (20%)
+timestep 1/10 > solve > iter 2 > residual norm: 7.2e+03 (43%)
+timestep 1/10 > solve > iter 3 > residual norm: 2.4e+01 (79%)
+timestep 1/10 > solve > iter 4 > residual norm: 8.3e-04 (100%)
+timestep 1/10 > solve > optimal value: 1.0e+08
+timestep 1/10 > phase.png
+timestep 2/10 > energy: 98,331μJ/m (84% mixture, 8% interface, 8% wall)
+timestep 2/10 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 2/10 > solve > iter 0 > residual norm: 1.3e+06
+timestep 2/10 > solve > iter 1 > residual norm: 1.7e+05 (14%)
+timestep 2/10 > solve > iter 2 > residual norm: 5.5e+03 (39%)
+timestep 2/10 > solve > iter 3 > residual norm: 1.0e+01 (84%)
+timestep 2/10 > solve > iter 4 > residual norm: 7.8e-05 (100%)
+timestep 2/10 > solve > optimal value: 9.4e+07
+timestep 2/10 > phase.png
+timestep 3/10 > energy: 90,085μJ/m (80% mixture, 12% interface, 8% wall)
+timestep 3/10 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 3/10 > solve > iter 0 > residual norm: 1.1e+06
+timestep 3/10 > solve > iter 1 > residual norm: 1.9e+05 (13%)
+timestep 3/10 > solve > iter 2 > residual norm: 5.4e+03 (38%)
+timestep 3/10 > solve > iter 3 > residual norm: 9.8e+00 (84%)
+timestep 3/10 > solve > iter 4 > residual norm: 6.4e-05 (100%)
+timestep 3/10 > solve > optimal value: 8.6e+07
+timestep 3/10 > phase.png
+timestep 4/10 > energy: 82,656μJ/m (73% mixture, 19% interface, 9% wall)
+timestep 4/10 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 4/10 > solve > iter 0 > residual norm: 9.9e+05
+timestep 4/10 > solve > iter 1 > residual norm: 1.3e+05 (15%)
+timestep 4/10 > solve > iter 2 > residual norm: 2.5e+03 (43%)
+timestep 4/10 > solve > iter 3 > residual norm: 2.4e+00 (94%)
+timestep 4/10 > solve > iter 4 > residual norm: 4.5e-06 (100%)
+timestep 4/10 > solve > optimal value: 8.0e+07
+timestep 4/10 > phase.png
+timestep 5/10 > energy: 77,415μJ/m (66% mixture, 25% interface, 9% wall)
+timestep 5/10 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 5/10 > solve > iter 0 > residual norm: 7.9e+05
+timestep 5/10 > solve > iter 1 > residual norm: 7.8e+04 (17%)
+timestep 5/10 > solve > iter 2 > residual norm: 9.6e+02 (49%)
+timestep 5/10 > solve > iter 3 > residual norm: 3.6e-01 (100%)
+timestep 5/10 > solve > optimal value: 7.6e+07
+timestep 5/10 > phase.png
+timestep 6/10 > energy: 74,117μJ/m (61% mixture, 30% interface, 10% wall)
+timestep 6/10 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 6/10 > solve > iter 0 > residual norm: 6.1e+05
+timestep 6/10 > solve > iter 1 > residual norm: 5.0e+04 (19%)
+timestep 6/10 > solve > iter 2 > residual norm: 4.7e+02 (54%)
+timestep 6/10 > solve > iter 3 > residual norm: 1.3e-01 (100%)
+timestep 6/10 > solve > optimal value: 7.3e+07
+timestep 6/10 > phase.png
+timestep 7/10 > energy: 71,874μJ/m (57% mixture, 33% interface, 10% wall)
+timestep 7/10 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 7/10 > solve > iter 0 > residual norm: 5.0e+05
+timestep 7/10 > solve > iter 1 > residual norm: 3.7e+04 (20%)
+timestep 7/10 > solve > iter 2 > residual norm: 3.5e+02 (55%)
+timestep 7/10 > solve > iter 3 > residual norm: 9.3e-02 (100%)
+timestep 7/10 > solve > optimal value: 7.1e+07
+timestep 7/10 > phase.png
+timestep 8/10 > energy: 70,163μJ/m (55% mixture, 34% interface, 10% wall)
+timestep 8/10 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 8/10 > solve > iter 0 > residual norm: 4.4e+05
+timestep 8/10 > solve > iter 1 > residual norm: 2.7e+04 (21%)
+timestep 8/10 > solve > iter 2 > residual norm: 1.7e+02 (61%)
+timestep 8/10 > solve > iter 3 > residual norm: 1.7e-02 (100%)
+timestep 8/10 > solve > optimal value: 6.9e+07
+timestep 8/10 > phase.png
+timestep 9/10 > energy: 68,744μJ/m (54% mixture, 35% interface, 10% wall)
+timestep 9/10 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 9/10 > solve > iter 0 > residual norm: 4.0e+05
+timestep 9/10 > solve > iter 1 > residual norm: 2.3e+04 (22%)
+timestep 9/10 > solve > iter 2 > residual norm: 1.1e+02 (63%)
+timestep 9/10 > solve > iter 3 > residual norm: 9.0e-03 (100%)
+timestep 9/10 > solve > optimal value: 6.8e+07
+timestep 9/10 > phase.png
+timestep 10/10 > energy: 67,484μJ/m (53% mixture, 36% interface, 11% wall)
+timestep 10/10 > solve > optimizing for argument φ (2601) and η (2601) using newton method
+timestep 10/10 > solve > iter 0 > residual norm: 3.8e+05
+timestep 10/10 > solve > iter 1 > residual norm: 2.4e+04 (22%)
+timestep 10/10 > solve > iter 2 > residual norm: 1.5e+02 (61%)
+timestep 10/10 > solve > iter 3 > residual norm: 1.9e-02 (100%)
+timestep 10/10 > solve > optimal value: 6.7e+07
+timestep 10/10 > phase.png
+finish 2025-09-28 16:48:34, elapsed 0:08
+log written to: file:///home/codex/Projects/CH2-gastruloid/custom-script/perf-tests/parallel-tests/blas-4threads/log.html
+real 8.37
+user 7.79
+sys 0.76
