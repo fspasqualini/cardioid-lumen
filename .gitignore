@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Simulation outputs (large files)
+sim-results/
+simulations/
+
+# Reference repositories (external code, too large for git)
+References/
+
+# HDF5 and data files
+*.h5
+*.hdf5
+*.npy
+*.npz
+
+# Compiled executables
+*.out
+*.o
+run_simulation
+
+# Logs
+*.log
+log.html
+
+# Temporary
+*.tmp
+*.bak

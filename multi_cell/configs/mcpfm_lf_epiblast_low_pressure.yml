@@ -1,0 +1,19 @@
+# Epiblast-like scenario: near-zero luminal pressure and slower cycle
+output_dir: sim-results/mcpfm_lf_epiblast_low_pressure
+timestamp_output: true
+output_format: npz
+snapshot_times: [0.0, 25.0, 50.0, 75.0, 100.0]
+mock: false
+
+# Longer tau_V and minimal xi to reflect low hydrostatic pressure
+upstream_command: >
+  bash run.sh epiblast_lp 400 0.02
+workdir: /Users/francescopasqualini/VibeProjects/CURSOR - lumens/References/cardioid_repos/MCPFM_for_Lumen_Fusion
+collect_dir: DATA/epiblast_lp
+clean_output_dir: true
+
+grid:
+  nx: 512
+  ny: 512
+  dx: 0.01
+  dy: 0.01

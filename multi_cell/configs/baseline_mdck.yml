@@ -1,0 +1,15 @@
+# Template for a real MCPFM_for_Lumen_Fusion MDCK baseline run.
+# Replace paths and arguments with the upstream solver invocation you use locally.
+output_dir: outputs/mcpfm_lumen_fusion_mdck
+output_format: npz
+snapshot_times: [0.0, 2000.0, 4000.0, 6000.0]
+
+upstream_command: >
+  python path/to/MCPFM_for_Lumen_Fusion/run.py --config path/to/mdck_baseline.json --output outputs/mcpfm_lumen_fusion_raw
+workdir: /abs/or/relative/path/to/upstream/repo
+env:
+  OMP_NUM_THREADS: 4
+
+grid:
+  dx: 1.0
+  dy: 1.0

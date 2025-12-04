@@ -1,0 +1,18 @@
+# Epiblast + myosin inhibition analog: low pressure, slow division, fusion suppressed
+output_dir: sim-results/mcpfm_lf_epiblast_bleb
+timestamp_output: true
+output_format: npz
+snapshot_times: [0.0, 25.0, 50.0, 75.0, 100.0]
+mock: false
+
+upstream_command: >
+  bash run.sh epiblast_bleb 450 0.00
+workdir: /Users/francescopasqualini/VibeProjects/CURSOR - lumens/References/cardioid_repos/MCPFM_for_Lumen_Fusion
+collect_dir: DATA/epiblast_bleb
+clean_output_dir: true
+
+grid:
+  nx: 512
+  ny: 512
+  dx: 0.01
+  dy: 0.01

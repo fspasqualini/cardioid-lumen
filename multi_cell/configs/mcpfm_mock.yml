@@ -1,0 +1,14 @@
+# Synthetic test run for exercising the lumen metrics pipeline without MCPFM.
+output_dir: outputs/mcpfm_mock
+output_format: npz
+snapshot_times: [0.0, 25.0, 50.0, 75.0, 100.0]
+mock: true
+
+grid:
+  nx: 192
+  ny: 192
+  dx: 1.0
+  dy: 1.0
+  mock_radius: 36
+  mock_interface: 4.0
+  mock_roughness: 0.18

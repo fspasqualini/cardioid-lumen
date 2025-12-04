@@ -1,0 +1,29 @@
+# Baseline MDCK (Madin-Darby Canine Kidney) epithelial cyst configuration
+# This is a standard smooth epithelial lumen configuration
+
+solver: hfsp  # or mcpfm_tauv, mcpfm_lumen_fusion
+
+parameters:
+  tstep: 1000000
+  xi: 0.31          # lumen pressure
+  eta: 0.008        # cell-cell adhesion
+  rho: 1.0
+  initial_lumen_size: 0.785
+  td: 280           # minimum time for cell division
+  vd: 0.1           # minimum volume for cell division
+
+system:
+  xmax: 800         # system size (from system_size.h)
+  ymax: 800
+  dx: 1.0
+  dy: 1.0
+
+output:
+  snapshot_interval: 10.0  # time units between snapshots
+  output_dir: "baseline_mdck"
+
+paths:
+  hfsp_repo: "../../References/cardioid_repos/hfsp"
+  # mcpfm_tauv_repo: "../../References/cardioid_repos/MCPFM_tauV-model"
+  # mcpfm_fusion_repo: "../../References/cardioid_repos/MCPFM_for_Lumen_Fusion"
+

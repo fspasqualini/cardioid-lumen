@@ -1,0 +1,27 @@
+# Baseline pancreatic cyst configuration
+# Alternative smooth epithelial lumen baseline
+
+solver: hfsp
+
+parameters:
+  tstep: 1000000
+  xi: 0.18          # different lumen pressure
+  eta: 0.008
+  rho: 1.0
+  initial_lumen_size: 0.70
+  td: 200
+  vd: 0.1
+
+system:
+  xmax: 800
+  ymax: 800
+  dx: 1.0
+  dy: 1.0
+
+output:
+  snapshot_interval: 10.0
+  output_dir: "baseline_pancreas"
+
+paths:
+  hfsp_repo: "../../References/cardioid_repos/hfsp"
+
